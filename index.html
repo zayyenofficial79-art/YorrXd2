@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YORR.</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital@1&family=Space+Mono&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{background:#050505;color:#fff;font-family:Inter,sans-serif;overflow-x:hidden}
+.anton{font-family:Anton}.serif{font-family:'Playfair Display';font-style:italic}.mono{font-family:'Space Mono'}
+.red{color:#ff3b1f}.bgred{background:#ff3b1f}
+.gridbg{background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:70px 70px}
+.glow{background:radial-gradient(circle at 75% 45%,rgba(255,40,0,.35),transparent 55%)}
+.marquee{display:flex;gap:2rem;white-space:nowrap;animation:m 12s linear infinite}
+@keyframes m{to{transform:translateX(-50%)}}
+.cursor{position:fixed;z-index:50;pointer-events:none;font-size:14px;transition:all 1.2s ease}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}.reveal.show{opacity:1;transform:none}
+</style></head>
+<body class="gridbg">
+<header class="fixed top-0 inset-x-0 z-40 bg-black/80 backdrop-blur flex justify-between items-center p-4 border-b border-white/10">
+<div class="flex gap-3 items-center"><div class="bgred w-9 h-9 grid place-items-center anton">Y</div><b class="tracking-[.35em]">YORR<span class="red">.</span></b></div><div class="text-2xl">☰</div>
+</header>
+
+<section class="glow min-h-screen pt-28 px-6 relative">
+<p class="mono text-xs tracking-widest"><span class="red">●</span> PORTOFOLIO PRIBADI — INDONESIA</p>
+<p class="serif text-3xl mt-8">Halo, saya</p>
+<h1 class="anton uppercase leading-[.9] text-[19vw]">Yorr<br>Xd<span class="red">.</span></h1>
+<p class="mono red tracking-widest mt-6 text-sm">WEB DEVELOPER / PELAJAR</p>
+<p class="text-xl text-zinc-300 mt-4">Menciptakan ide,<br>membangun pengalaman digital.</p>
+<div class="flex gap-6 items-center mt-8"><a href="#karya" class="bgred px-6 py-4 mono text-xs tracking-widest">JELAJAHI PORTOFOLIO ↗</a><a href="#about" class="mono text-xs tracking-widest">KENALI SAYA ↓</a></div>
+<div class="relative h-80 mt-10 overflow-hidden">
+<div class="anton text-[34vw] leading-none text-[#ff3b1f] absolute -left-4 bottom-0">YORR</div>
+<div class="absolute right-2 bottom-0 text-[190px] leading-none drop-shadow-[0_0_25px_#ff3b1f]">👤</div>
+<div class="anton red text-8xl absolute right-20 bottom-28">?</div>
+<p class="absolute right-0 top-6 rotate-90 mono text-[10px] tracking-[.3em] text-zinc-400">IDENTITAS DIGITAL — 2026</p>
+</div>
+<div class="grid grid-cols-3 border-t border-white/15 py-6">
+<div><p class="anton red text-5xl">16+</p><p class="mono text-[10px] mt-2">TAHUN USIA</p></div>
+<div><p class="anton red text-5xl">03</p><p class="mono text-[10px] mt-2">PROYEK & EKSPERIMEN</p></div>
+<div><p class="anton red text-5xl">∞</p><p class="mono text-[10px] mt-2">IDE UNTUK DIBANGUN</p></div>
+</div>
+</section>
+
+<div class="bgred overflow-hidden py-3 anton text-2xl"><div class="marquee"><span>IDEA EXPLORER ✦ REACT ✦ INDONESIA ✦ YORR ✦</span><span>IDEA EXPLORER ✦ REACT ✦ INDONESIA ✦ YORR ✦</span></div></div>
+
+<section id="about" class="px-6 py-20 reveal">
+<p class="mono red text-xs">01 — KENALI SAYA</p>
+<h2 class="anton text-6xl leading-none mt-4">DI BALIK <span class="red">TANDA TANYA.</span></h2>
+<p class="anton red text-[120px] leading-none mt-8">16</p><p class="mono text-xs">TAHUN</p>
+<p class="text-zinc-300 mt-6 leading-relaxed">Halo! Aku <b class="text-white">Yorr Xd</b>, biasa dipanggil Yorr. Aku tertarik pada dunia teknologi, kreativitas, serta pengembangan web.</p>
+<p class="text-zinc-300 mt-4">Saat ini aku sedang belajar dan bereksperimen untuk mengubah ide menjadi pengalaman digital.</p>
+<div class="flex gap-2 mt-6 flex-wrap"><span class="border border-white/20 px-3 py-2 mono text-xs">WEB DEVELOPER</span><span class="border border-white/20 px-3 py-2 mono text-xs">PELAJAR</span><span class="border border-white/20 px-3 py-2 mono text-xs">IDEA EXPLORER</span></div>
+<div class="border border-white/15 mt-8 p-5 space-y-4">
+<p class="mono red text-xs">FAKTA SINGKAT</p>
+<p class="flex justify-between border-b border-white/10 pb-3"><span class="text-zinc-500">Nama</span><b>Yorr Xd</b></p>
+<p class="flex justify-between border-b border-white/10 pb-3"><span class="text-zinc-500">Panggilan</span><b>Yorr</b></p>
+<p class="flex justify-between border-b border-white/10 pb-3"><span class="text-zinc-500">Asal</span><b>Indonesia</b></p>
+<p class="flex justify-between"><span class="text-zinc-500">Fokus</span><b>Web Development</b></p>
+</div></section>
+
+<section id="karya" class="px-6 py-16 reveal">
+<p class="mono red text-xs">02 — KARYA PILIHAN</p>
+<h2 class="anton text-6xl mt-4">IDE YANG JADI <span class="red">NYATA.</span></h2>
+<div class="border border-white/15 mt-10 p-6 bg-gradient-to-b from-red-950/40 to-black text-center">
+<p class="mono text-xs flex justify-between"><span>PROYEK / 001</span><span>EKSPERIMEN DIGITAL</span></p>
+<div class="text-[130px] my-6">🧩</div>
+<p class="text-left mono red text-xs">PROYEK PERSONAL</p>
+<h3 class="anton text-6xl text-left">BOT WA<br><span class="red">AI PRO.</span></h3>
+<p class="text-left text-zinc-400 mt-4">Eksperimen bot WhatsApp dan website interaktif yang sedang dikembangkan.</p>
+</div>
+<div class="border border-white/15 mt-6 p-6"><p class="mono text-xs">PROJECT / 002</p><h3 class="anton text-5xl mt-8">KIRIM PESAN ANONIM</h3><div class="border border-white/20 p-4 mt-6 text-zinc-500">Tulis pesanmu di sini...</div><button class="bgred px-6 py-3 mono text-xs mt-4">KIRIM</button></div>
+<div class="border border-white/15 mt-6 p-6"><p class="mono text-xs">PROJECT / 003</p><pre class="bg-zinc-900 p-5 mt-6 text-sm overflow-auto">const idea = "something great";
+
+function create() {
+  return &lt;Experience /&gt;;
+}</pre><h3 class="anton text-4xl mt-6">CREATIVE CODING LAB</h3></div>
+</section>
+
+<section class="px-6 py-16 reveal">
+<p class="mono red text-xs">03 — HAL-HAL YANG SAYA SUKAI</p>
+<h2 class="anton text-6xl mt-4">PILIHAN <span class="red">PERSONAL.</span></h2>
+<h3 class="anton text-4xl mt-12">FILM FAVORIT</h3>
+<div class="grid grid-cols-2 gap-4 mt-6">
+<div><img class="w-full h-64 object-cover" src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"><b class="block mt-3">Spider-Man</b><span class="text-zinc-500 text-sm">Aksi</span></div>
+<div><img class="w-full h-64 object-cover" src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"><b class="block mt-3">Minions</b><span class="text-zinc-500 text-sm">Animasi / Komedi</span></div>
+</div>
+<h3 class="anton text-4xl mt-14">MAKANAN FAVORIT</h3>
+<div class="mt-6 space-y-px">
+<div class="flex gap-4 border border-white/10"><img class="w-32 h-28 object-cover" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400"><div class="py-4"><b>Ayam Goreng</b><p class="text-zinc-500 text-sm">Dengan sambal dan lalapan.</p></div></div>
+<div class="flex gap-4 border border-white/10"><img class="w-32 h-28 object-cover" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400"><div class="py-4"><b>Nasi Goreng</b><p class="text-zinc-500 text-sm">Disajikan dengan telur mata sapi.</p></div></div>
+<div class="flex gap-4 border border-white/10"><img class="w-32 h-28 object-cover" src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400"><div class="py-4"><b>Mie Goreng</b><p class="text-zinc-500 text-sm">Mie goreng dengan telur.</p></div></div>
+</div>
+<h3 class="anton text-4xl mt-14">MUSIK FAVORIT</h3>
+<div class="mt-6 divide-y divide-white/10">
+<p class="py-4">01 &nbsp;<b>Great Expectations</b> <span class="text-zinc-500">— Sienna Spiro</span></p>
+<p class="py-4">02 &nbsp;<b>The Fate of Ophelia</b> <span class="text-zinc-500">— Taylor Swift</span></p>
+<p class="py-4">03 &nbsp;<b>WILDFLOWER</b> <span class="text-zinc-500">— Billie Eilish</span></p>
+<p class="py-4">04 &nbsp;<b>About You</b> <span class="text-zinc-500">— The 1975</span></p>
+</div></section>
+
+<section class="px-6 py-16 reveal">
+<p class="mono red text-xs">04 — AKTIVITAS SAYA</p>
+<h2 class="anton text-6xl mt-4">WAKTU UNTUK <span class="red">BEREKSPLORASI.</span></h2>
+<div class="border border-white/15 mt-10"><div class="h-48 bg-gradient-to-r from-orange-500 to-yellow-300 grid place-items-center anton text-6xl text-black">FREE FIRE</div><div class="p-6"><p class="mono red text-xs">GAMING</p><h3 class="anton text-4xl mt-2">FREE FIRE</h3><p class="text-zinc-400">Game yang saya mainkan untuk bersantai.</p></div></div>
+<div class="border border-white/15 mt-6"><div class="h-48 bg-zinc-800 grid place-items-center anton text-6xl">ROBLOX</div><div class="p-6"><p class="mono red text-xs">GAMING</p><h3 class="anton text-4xl mt-2">ROBLOX</h3><p class="text-zinc-400">Menjelajahi berbagai pengalaman.</p></div></div>
+<div class="border border-white/15 mt-6"><div class="h-48 bg-zinc-900 grid place-items-center text-7xl">💻</div><div class="p-6"><p class="mono red text-xs">KREATIVITAS & TEKNOLOGI</p><h3 class="anton text-4xl mt-2">CODING</h3><p class="text-zinc-400">Mengubah ide menjadi website.</p></div></div>
+</section>
+
+<section class="px-6 py-16 reveal">
+<p class="mono red text-xs">05 — TUJUAN YANG INGIN DIKUNJUNGI</p>
+<h2 class="anton text-6xl mt-4">TEMPAT YANG INGIN <span class="red">DIDATANGI.</span></h2>
+<div class="relative mt-10"><img class="w-full h-72 object-cover" src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=900"><h3 class="anton text-6xl absolute bottom-8 left-5 drop-shadow">MAKKAH</h3></div>
+<div class="relative mt-6"><img class="w-full h-72 object-cover" src="https://images.unsplash.com/photo-1585036156171-384164a8c675?w=900"><h3 class="anton text-6xl absolute bottom-8 left-5 drop-shadow">MADINAH</h3></div>
+</section>
+
+<section class="px-6 py-20 glow reveal">
+<p class="mono red text-xs">06 / SAMPAI JUMPA</p>
+<h2 class="anton text-7xl leading-none mt-4">ADA IDE?<br><span class="red">MARI WUJUDKAN.</span></h2>
+<p class="text-zinc-400 mt-6">Terima kasih sudah menjelajahi dunia kecil saya.</p>
+<a href="#" class="inline-block bgred px-7 py-4 mono text-xs tracking-widest mt-8">HUBUNGI SAYA ↗</a>
+<div class="mt-12 divide-y divide-white/10">
+<p class="py-5 flex justify-between"><span class="mono text-xs text-zinc-500">LOKASI</span><b>Indonesia</b></p>
+<p class="py-5 flex justify-between"><span class="mono text-xs text-zinc-500">STATUS</span><b><span class="red">●</span> Terbuka untuk ide baru</b></p>
+</div>
+<p class="mono text-xs text-zinc-500 mt-16 flex justify-between"><span>YORR XD<br>© 2026 YORR</span><span>INDONESIA</span></p>
+</section>
+
+<div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 bg-black/90 border border-white/20 flex items-center gap-4 px-4 py-2 mono text-xs">
+<span><span class="red">●</span> YORR REBUILD <span id="count">0</span>/300</span>
+<button onclick="this.parentElement.remove()" class="bgred px-4 py-2">LEWATI</button>
+</div>
+
+<script>
+let n=0;let iv=setInterval(()=>{n+=Math.floor(Math.random()*5)+1;if(n>=300){n=300;clearInterval(iv)}document.getElementById('count').textContent=n},120);
+const colors=['#ff3b1f','#00c2ff','#ffd60a','#00e676','#ff4dff'];
+for(let i=0;i<18;i++){let c=document.createElement('div');c.className='cursor';c.textContent='➤';c.style.color=colors[i%5];document.body.appendChild(c);
+setInterval(()=>{c.style.left=Math.random()*90+'vw';c.style.top=Math.random()*90+'vh'},1400+i*100)}
+let obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')));document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body></html>
