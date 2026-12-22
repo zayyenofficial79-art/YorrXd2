@@ -202,5 +202,6 @@ document.querySelectorAll('#karya > div, #aktivitas > div').forEach(card=>{
 <script>
 document.querySelectorAll('.reveal').forEach(e=>e.classList.add('show'));
 let c=0;let t=setInterval(()=>{c+=3;if(c>=300){c=300;clearInterval(t)}let el=document.getElementById('count');if(el)el.textContent=c},50);
+<style>.reveal{opacity:1!important;transform:none!important}</style>
 </script>
 </body></html>
