@@ -196,5 +196,11 @@ document.querySelectorAll('#karya > div, #aktivitas > div').forEach(card=>{
   card.style.cursor='pointer';
   card.onclick=()=>alert(card.querySelector('h3')?.textContent || 'YORR');
 });
+  <style>
+.reveal{opacity:1 !important;transform:none !important}
+</style>
+<script>
+document.querySelectorAll('.reveal').forEach(e=>e.classList.add('show'));
+let c=0;let t=setInterval(()=>{c+=3;if(c>=300){c=300;clearInterval(t)}let el=document.getElementById('count');if(el)el.textContent=c},50);
 </script>
 </body></html>
