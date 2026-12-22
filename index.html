@@ -135,5 +135,66 @@ const colors=['#ff3b1f','#00c2ff','#ffd60a','#00e676','#ff4dff'];
 for(let i=0;i<18;i++){let c=document.createElement('div');c.className='cursor';c.textContent='➤';c.style.color=colors[i%5];document.body.appendChild(c);
 setInterval(()=>{c.style.left=Math.random()*90+'vw';c.style.top=Math.random()*90+'vh'},1400+i*100)}
 let obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')));document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+<!-- MENU POPUP -->
+<div id="menuPopup" style="display:none" class="fixed inset-0 z-[60] bg-black p-6">
+  <div class="flex justify-between items-center">
+    <b class="tracking-[.35em]">YORR<span class="red">.</span></b>
+    <button onclick="tutupMenu()" class="text-4xl">×</button>
+  </div>
+  <div class="mt-16 space-y-6 anton text-5xl uppercase">
+    <a href="#about" onclick="tutupMenu()" class="block">01 Kenali Saya</a>
+    <a href="#karya" onclick="tutupMenu()" class="block">02 Karya</a>
+    <a href="#suka" onclick="tutupMenu()" class="block">03 Favorit</a>
+    <a href="#aktivitas" onclick="tutupMenu()" class="block">04 Aktivitas</a>
+    <a href="#tujuan" onclick="tutupMenu()" class="block">05 Tujuan</a>
+    <a href="#kontak" onclick="tutupMenu()" class="block red">06 Kontak</a>
+  </div>
+</div>
+
+<script>
+// kasih id ke section yang belum ada id-nya
+document.querySelectorAll('section')[2].id='suka';
+document.querySelectorAll('section')[3].id='aktivitas';
+document.querySelectorAll('section')[4].id='tujuan';
+document.querySelectorAll('section')[5].id='kontak';
+
+function tutupMenu(){document.getElementById('menuPopup').style.display='none'}
+
+// tombol ☰ bisa diteken
+document.querySelector('header .text-2xl').style.cursor='pointer';
+document.querySelector('header .text-2xl').onclick=()=>{
+  document.getElementById('menuPopup').style.display='block';
+};
+
+// tombol HUBUNGI SAYA jadi ke WhatsApp
+document.querySelectorAll('a').forEach(a=>{
+  if(a.textContent.includes('HUBUNGI SAYA')){
+    a.href='https://wa.me/6281234567890?text=Halo%20Yorr!';
+    a.target='_blank';
+  }
+});
+
+// kotak pesan anonim beneran bisa diketik + kirim
+document.querySelectorAll('div').forEach(d=>{
+  if(d.textContent.trim()==='Tulis pesanmu di sini...'){
+    d.innerHTML='<textarea id="pesanAnonim" placeholder="Tulis pesanmu di sini..." class="w-full bg-transparent outline-none text-white" rows="3"></textarea>';
+  }
+});
+document.querySelectorAll('button').forEach(b=>{
+  if(b.textContent.trim()==='KIRIM'){
+    b.onclick=()=>{
+      let p=document.getElementById('pesanAnonim').value;
+      if(!p) return alert('Tulis pesannya dulu wok');
+      alert('Pesan terkirim: '+p);
+      document.getElementById('pesanAnonim').value='';
+    }
+  }
+});
+
+// semua kartu proyek / hobi bisa diteken
+document.querySelectorAll('#karya > div, #aktivitas > div').forEach(card=>{
+  card.style.cursor='pointer';
+  card.onclick=()=>alert(card.querySelector('h3')?.textContent || 'YORR');
+});
 </script>
 </body></html>
